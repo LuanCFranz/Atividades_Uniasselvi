@@ -1,0 +1,110 @@
+#include <string.h>
+#include <stdio.h>
+
+int main() {
+    float a, b, c;
+    printf("-------------------------------------------\n");
+    printf("digite o primeiro segmento do triangulo: ");
+    scanf("%f", &a);
+
+    printf("digite o segundo segmento do triangulo: ");
+    scanf("%f", &b);
+
+    printf("digite o terceiro segmento do triangulo: ");
+    scanf("%f", &c);
+
+    if (a < b + c && b < a + c && c < a + b) {
+        if (a == b && b == c) {
+            printf("Triangulo equilatero.\n");
+        }
+        else if (a == b || a == c || b == c) {
+            printf("Triangulo isoceles.\n");
+        }
+        else {
+            printf("Triangulo escaleno.\n");
+        }
+    }
+    else {
+        printf("Os segmentos nao formam um triangulo.\n");
+    }
+
+    return 0;
+
+}
+
+
+--------------------------------------------------------
+
+#include <string.h>
+#include <stdio.h>
+
+int main() {
+    float a, b, c;
+    printf("-------------------------------------------\n");
+    printf("digite o primeiro valor: ");
+    scanf("%f", &a);
+    
+    b = a+b;
+
+    printf("digite o segundo valor: ");
+    scanf("%f", &a);
+    
+    b = a+b;
+
+    printf("digite o terceiro valor: ");
+    scanf("%f", &a);
+    b = a+b;
+    
+    printf("digite o quarto valor: ");
+    scanf("%f", &a);
+    b = a+b;
+    
+    printf("digite o quinto valor: ");
+    scanf("%f", &a);
+    b = a+b;
+    
+    
+    
+    printf("");
+
+ 
+
+    return 0;
+
+}
+
+
+#include <string.h>
+#include <stdio.h>
+
+void main() {
+
+    char nome[100];
+    double valorhora, horasTrabalhadas, somaBruto,somaLiquido, desconto;
+
+    desconto = 111.10;
+    printf("-------------------------------------------\n");
+
+    printf("Digite o seu nome completo: ");
+    scanf(" %[^\n]", nome);
+
+    if (nome != "fim"){
+        printf("Enecerrando o programa\n");
+        return;
+    }
+
+    printf("Digite o valor do seu salario por hora: ");
+    scanf("%lf", &valorhora);
+
+    printf("Digite o numero de horas que vc trabalhou: ");
+    scanf("%lf", &horasTrabalhadas);
+
+    somaBruto = valorhora * horasTrabalhadas;
+    somaLiquido = somaBruto - desconto;
+
+    printf("\nFuncionario: %s\n", nome);
+    printf("Salario Bruto: R$ %.2lf\n", somaBruto);
+    printf("Salario Liquido: R$ %.2lf\n", somaLiquido);
+
+
+}
